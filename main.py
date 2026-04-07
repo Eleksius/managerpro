@@ -1,7 +1,6 @@
 import sqlite3
 import asyncio
 import re
-import socks  # <-- Добавили импорт для работы с прокси
 from google import genai
 from telethon import TelegramClient, events, types
 from telethon.tl.functions.channels import GetFullChannelRequest
@@ -43,15 +42,10 @@ def extract_admin(text):
     return match.group(1) if match else None
 
 
-# --- НАСТРОЙКА КЛИЕНТА TELEGRAM С ПРОКСИ ---
-# Если у тебя HTTP прокси вместо SOCKS5, замени socks.SOCKS5 на socks.HTTP
-proxy_settings = (socks.HTTP, 'localhost', 10809)  # <-- Измени порт, если нужно
-
 client = TelegramClient(
     'session_pro',
     config.API_ID,
-    config.API_HASH,
-    proxy=proxy_settings  # <-- Передаем настройки прокси сюда
+    config.API_HASH  # <-- Передаем настройки прокси сюда
 )
 
 
