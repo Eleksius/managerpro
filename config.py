@@ -1,7 +1,7 @@
 # --- ДОСТУПЫ ---
-API_ID = 29819470  # Замени на свой
-API_HASH = '14faa649580221857eb53ac4e9478ed6'
-GEMINI_KEY = 'AIzaSyBYr984L6eWt_jfCsbuM9P7zuwkw7ujXcY'
+API_ID = 0  # Замени на свой
+API_HASH = ''
+GEMINI_KEY = ''
 MY_USERNAME = '@eleksius'
 
 # --- НАСТРОЙКИ МОНИТОРИНГА ---
